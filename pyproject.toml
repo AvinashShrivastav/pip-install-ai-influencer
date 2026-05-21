@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-influencer"
+version = "0.1.0"
+description = "Create and manage AI-powered Instagram influencers programmatically"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["instagram", "ai", "influencer", "automation", "social-media"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "requests>=2.31",
+    "cloudinary>=1.36",
+    "apscheduler>=3.10",
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-mock", "responses", "black", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/AvinashShrivastav/pip-install-ai-influencer"
+Repository = "https://github.com/AvinashShrivastav/pip-install-ai-influencer"
+Documentation = "https://github.com/AvinashShrivastav/pip-install-ai-influencer#readme"
+
